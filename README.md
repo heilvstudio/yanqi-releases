@@ -1,4 +1,4 @@
-﻿# 言栖（Yanqi）发布页
+# 言栖（Yanqi）发布页
 
 言栖（`app.yanqi.bot`）是安卓上的多渠道官方机器人后台：QQ 机器人在手机上本地运行，AI 对话、识图、联网搜索和表情库都不经过开发者服务器。
 
@@ -6,11 +6,24 @@
 
 | 版本 | 版本号 | 安装包 |
 |---|---|---|
-| 0.1.20 | 21 | [Yanqi-0.1.20.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.20/Yanqi-0.1.20.apk) |
+| 0.1.22 | 23 | [Yanqi-0.1.22.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.22/Yanqi-0.1.22.apk) |
 
 - 更新清单（应用内自动更新的数据源）：<https://github.com/heilvstudio/yanqi-releases/releases/latest/download/latest.json>
 - 应用内路径：「设置 → 关于与更新 → 检查更新」，下载后自动校验 SHA-256，再交给系统安装器。
 - 签名与之前版本一致（Release 签名，`CN=Yanqi`），可直接覆盖安装。
+
+## 0.1.22 变化
+
+- 开启 R8 代码混淆/裁剪与资源压缩：APK 从约 21 MB 缩到约 7 MB，功能不变
+- 修复 R8 首版导致飞书连接出现 `b81: connect failed` 的问题
+
+## 0.1.21 变化
+
+- 机器人编辑页「追加人设」和「设置 → AI 服务 → 系统提示词」都加了可收起的「预设人设 10 个」
+- 10 种风格：猫娘、傲娇、毒舌吐槽、温柔知心、高效助理、冷幽默段子手、知心老朋友、英语口语教练、故事大王、旅行向导
+- 人设框为空时点预设直接填入；已有内容则问「替换」还是「接在后面」；填完仍可随意改
+- 每条预设标注来源：言栖原创的按常见风格自写；标 CC0 的译改自 github.com/f/awesome-chatgpt-prompts（CC0 1.0）
+- 功能与 0.1.20 相同
 
 ## 0.1.20 变化
 
