@@ -6,11 +6,15 @@
 
 | 版本 | 版本号 | 安装包 |
 |---|---|---|
-| 0.1.16 | 17 | [Yanqi-0.1.16.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.16/Yanqi-0.1.16.apk) |
+| 0.1.17 | 18 | [Yanqi-0.1.17.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.17/Yanqi-0.1.17.apk) |
 
 - 更新清单（应用内自动更新的数据源）：<https://github.com/heilvstudio/yanqi-releases/releases/latest/download/latest.json>
 - 应用内路径：「设置 → 关于与更新 → 检查更新」，下载后自动校验 SHA-256，再交给系统安装器。
 - 签名与之前版本一致（Release 签名，`CN=Yanqi`），可直接覆盖安装。
+
+## 0.1.17 变化
+
+- 移除应用锁（此前只在冷启动时生效，半残）：同时清理相关设置项、权限与依赖
 
 ## 0.1.16 变化
 
