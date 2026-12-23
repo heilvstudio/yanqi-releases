@@ -6,13 +6,18 @@
 
 | 版本 | 版本号 | 安装包 |
 |---|---|---|
-| 0.1.15 | 16 | [Yanqi-0.1.15.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.15/Yanqi-0.1.15.apk) |
+| 0.1.16 | 17 | [Yanqi-0.1.16.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.16/Yanqi-0.1.16.apk) |
 
 - 更新清单（应用内自动更新的数据源）：<https://github.com/heilvstudio/yanqi-releases/releases/latest/download/latest.json>
 - 应用内路径：「设置 → 关于与更新 → 检查更新」，下载后自动校验 SHA-256，再交给系统安装器。
 - 签名与之前版本一致（Release 签名，`CN=Yanqi`），可直接覆盖安装。
 
+## 0.1.16 变化
+
+- 应用内更新联调版本：验证「发现新版本 → 下载 → SHA-256 校验 → 系统安装器」全流程；功能与 0.1.15 相同
+
 ## 0.1.15 变化
+
 
 - 群聊智能接话：群消息默认交给 AI 判断要不要接话，不必每条都 @；可在机器人设置改回「仅 @ 时回复」
 - 修复 QQ 群 @ 机器人无响应：订阅 `GROUP_MESSAGE_CREATE`
