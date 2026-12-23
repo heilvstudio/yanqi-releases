@@ -6,11 +6,16 @@
 
 | 版本 | 版本号 | 安装包 |
 |---|---|---|
-| 0.1.17 | 18 | [Yanqi-0.1.17.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.17/Yanqi-0.1.17.apk) |
+| 0.1.18 | 19 | [Yanqi-0.1.18.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.18/Yanqi-0.1.18.apk) |
 
 - 更新清单（应用内自动更新的数据源）：<https://github.com/heilvstudio/yanqi-releases/releases/latest/download/latest.json>
 - 应用内路径：「设置 → 关于与更新 → 检查更新」，下载后自动校验 SHA-256，再交给系统安装器。
 - 签名与之前版本一致（Release 签名，`CN=Yanqi`），可直接覆盖安装。
+
+## 0.1.18 变化
+
+- 飞书机器人配置教程写详细：App 内「设置 → 使用说明」第 3 节给出从创建应用到发布的 9 步流程与常见问题；机器人编辑页的飞书说明同步更新
+- 功能与 0.1.17 相同
 
 ## 0.1.17 变化
 
