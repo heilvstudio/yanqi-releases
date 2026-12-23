@@ -1,4 +1,4 @@
-# 言栖（Yanqi）发布页
+﻿# 言栖（Yanqi）发布页
 
 言栖（`app.yanqi.bot`）是安卓上的多渠道官方机器人后台：QQ 机器人在手机上本地运行，AI 对话、识图、联网搜索和表情库都不经过开发者服务器。
 
@@ -6,12 +6,18 @@
 
 | 版本 | 版本号 | 安装包 |
 |---|---|---|
-| 0.1.19 | 20 | [Yanqi-0.1.19.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.19/Yanqi-0.1.19.apk) |
+| 0.1.20 | 21 | [Yanqi-0.1.20.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.20/Yanqi-0.1.20.apk) |
 
 - 更新清单（应用内自动更新的数据源）：<https://github.com/heilvstudio/yanqi-releases/releases/latest/download/latest.json>
 - 应用内路径：「设置 → 关于与更新 → 检查更新」，下载后自动校验 SHA-256，再交给系统安装器。
 - 签名与之前版本一致（Release 签名，`CN=Yanqi`），可直接覆盖安装。
 
+## 0.1.20 变化
+
+- 保存单个机器人时只重启它自己，其他机器人不再被连带重连
+- 微信 ClawBot 正在连接/重连时，状态旁会出现温和的慢连接提示（微信 ClawBot 握手本身可能多花一点时间）
+- 飞书权限代码可以点按复制：App 内「使用说明」顶部和飞书机器人编辑页的「接入说明」下新增可复制的权限列表，另附整段 JSON 可一键复制，用于飞书开放平台的批量导入权限
+- 功能与 0.1.19 相同
 ## 0.1.19 变化
 
 - 机器人编辑页关掉「群聊只响应 @」后，开关下方直接显示提示：关闭后不代表每条群消息都会回复，由 AI 判断要不要主动接话，拿不准或觉得不适合插话时会保持安静——这是正常行为，不是掉线或故障
