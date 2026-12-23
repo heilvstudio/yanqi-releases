@@ -6,11 +6,17 @@
 
 | 版本 | 版本号 | 安装包 |
 |---|---|---|
-| 0.1.18 | 19 | [Yanqi-0.1.18.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.18/Yanqi-0.1.18.apk) |
+| 0.1.19 | 20 | [Yanqi-0.1.19.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.19/Yanqi-0.1.19.apk) |
 
 - 更新清单（应用内自动更新的数据源）：<https://github.com/heilvstudio/yanqi-releases/releases/latest/download/latest.json>
 - 应用内路径：「设置 → 关于与更新 → 检查更新」，下载后自动校验 SHA-256，再交给系统安装器。
 - 签名与之前版本一致（Release 签名，`CN=Yanqi`），可直接覆盖安装。
+
+## 0.1.19 变化
+
+- 机器人编辑页关掉「群聊只响应 @」后，开关下方直接显示提示：关闭后不代表每条群消息都会回复，由 AI 判断要不要主动接话，拿不准或觉得不适合插话时会保持安静——这是正常行为，不是掉线或故障
+- App 内「使用说明」同步补充 QQ 与飞书的群聊说明：飞书开通 `im:message.group_msg` 只是收得到未 @ 消息，回不回仍由 AI 判断；常见问题新增「群里不 @ 不回」的排查步骤
+- 功能与 0.1.18 相同
 
 ## 0.1.18 变化
 
