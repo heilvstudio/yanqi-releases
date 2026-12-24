@@ -6,12 +6,16 @@
 
 | 版本 | 版本号 | 安装包 |
 |---|---|---|
-| 0.1.34 | 35 | [Yanqi-0.1.34.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.34/Yanqi-0.1.34.apk) |
+| 0.1.36 | 37 | [Yanqi-0.1.36.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.36/Yanqi-0.1.36.apk) |
 
 - 更新清单（应用内自动更新的数据源）：<https://github.com/heilvstudio/yanqi-releases/releases/latest/download/latest.json>
 - 应用内路径：「设置 → 关于与更新 → 检查更新」，下载后自动校验 SHA-256，再交给系统安装器。
 - 签名与之前版本一致（Release 签名，`CN=Yanqi`），可直接覆盖安装。
 
+## 0.1.36 变化
+
+- 对话记录右侧导航滑块改为按像素比例定位（真实高度累计），跟手不跳；修复底部跳变
+- 0.1.35 为中间调试版，未发布，直接使用 0.1.36
 ## 0.1.34 变化
 
 - 修复：对话记录右侧导航滑块在真机上不更新位置——滑块位移改到组合期的 `Modifier.offset`（此前写在 `graphicsLayer` 绘制 lambda 里读 state 不触发重绘）；拖动仍按像素滚动
