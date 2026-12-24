@@ -6,11 +6,16 @@
 
 | 版本 | 版本号 | 安装包 |
 |---|---|---|
-| 0.1.23 | 24 | [Yanqi-0.1.23.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.23/Yanqi-0.1.23.apk) |
+| 0.1.24 | 25 | [Yanqi-0.1.24.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.24/Yanqi-0.1.24.apk) |
 
 - 更新清单（应用内自动更新的数据源）：<https://github.com/heilvstudio/yanqi-releases/releases/latest/download/latest.json>
 - 应用内路径：「设置 → 关于与更新 → 检查更新」，下载后自动校验 SHA-256，再交给系统安装器。
 - 签名与之前版本一致（Release 签名，`CN=Yanqi`），可直接覆盖安装。
+
+## 0.1.24 变化
+
+- 修复联网搜索回答旧闻：每次请求注入当前北京时间日期，并要求时效性问题先联网搜索、以最新结果为准
+- 模型输出上限 1800 → 4096 tokens
 
 ## 0.1.23 变化
 
