@@ -6,12 +6,17 @@
 
 | 版本 | 版本号 | 安装包 |
 |---|---|---|
-| 0.1.37 | 38 | [Yanqi-0.1.37.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.37/Yanqi-0.1.37.apk) |
+| 0.1.38 | 39 | [Yanqi-0.1.38.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.38/Yanqi-0.1.38.apk) |
 
 - 更新清单（应用内自动更新的数据源）：<https://github.com/heilvstudio/yanqi-releases/releases/latest/download/latest.json>
 - 应用内路径：「设置 → 关于与更新 → 检查更新」，下载后自动校验 SHA-256，再交给系统安装器。
 - 签名与之前版本一致（Release 签名，`CN=Yanqi`），可直接覆盖安装。
 
+## 0.1.38 变化
+
+- 新增「语音转文字」：设置 → AI 服务 → 语音转文字，可填任意 OpenAI 兼容的转写接口（地址 / Key / 模型，默认 whisper-1；例如 Groq + whisper-large-v3-turbo）
+- QQ、飞书语音消息自动下载并转成文字再交给模型；未开启时收到语音只提示去设置里开启。企微、微信语音文本由平台提供
+- 只做「收语音 → 转文字」，暂不支持发出语音
 ## 0.1.37 变化
 
 - 长按机器人卡片可「归档」或「删除」，均需二次确认：归档会停用连接并从主列表收起（凭证、人设、聊天记录保留，可恢复）；删除会清除凭证、人设和聊天记录，不可恢复
