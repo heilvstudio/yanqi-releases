@@ -6,11 +6,17 @@
 
 | 版本 | 版本号 | 安装包 |
 |---|---|---|
-| 0.1.36 | 37 | [Yanqi-0.1.36.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.36/Yanqi-0.1.36.apk) |
+| 0.1.37 | 38 | [Yanqi-0.1.37.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.37/Yanqi-0.1.37.apk) |
 
 - 更新清单（应用内自动更新的数据源）：<https://github.com/heilvstudio/yanqi-releases/releases/latest/download/latest.json>
 - 应用内路径：「设置 → 关于与更新 → 检查更新」，下载后自动校验 SHA-256，再交给系统安装器。
 - 签名与之前版本一致（Release 签名，`CN=Yanqi`），可直接覆盖安装。
+
+## 0.1.37 变化
+
+- 长按机器人卡片可「归档」或「删除」，均需二次确认：归档会停用连接并从主列表收起（凭证、人设、聊天记录保留，可恢复）；删除会清除凭证、人设和聊天记录，不可恢复
+- 群聊认人：企业微信群聊把发言人 userid 传给模型（QQ、飞书此前已有昵称）
+- 多服务商联网搜索：DeepSeek 仍用官方内置搜索；其他服务商改用 App 代查必应 RSS 网页摘要，把结果作为参考资料交给模型
 
 ## 0.1.36 变化
 
