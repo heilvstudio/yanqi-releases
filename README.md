@@ -6,11 +6,16 @@
 
 | 版本 | 版本号 | 安装包 |
 |---|---|---|
-| 0.1.22 | 23 | [Yanqi-0.1.22.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.22/Yanqi-0.1.22.apk) |
+| 0.1.23 | 24 | [Yanqi-0.1.23.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.23/Yanqi-0.1.23.apk) |
 
 - 更新清单（应用内自动更新的数据源）：<https://github.com/heilvstudio/yanqi-releases/releases/latest/download/latest.json>
 - 应用内路径：「设置 → 关于与更新 → 检查更新」，下载后自动校验 SHA-256，再交给系统安装器。
 - 签名与之前版本一致（Release 签名，`CN=Yanqi`），可直接覆盖安装。
+
+## 0.1.23 变化
+
+- 应用内更新全链路联调版本：真机验证 0.1.22 → 0.1.23 的「发现新版本 → 下载 → SHA-256 校验 → 系统安装器 → 覆盖安装」全流程
+- 功能与 0.1.22 相同
 
 ## 0.1.22 变化
 
