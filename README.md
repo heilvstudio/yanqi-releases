@@ -6,11 +6,21 @@
 
 | 版本 | 版本号 | 安装包 |
 |---|---|---|
-| 0.1.25 | 26 | [Yanqi-0.1.25.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.25/Yanqi-0.1.25.apk) |
+| 0.1.27 | 28 | [Yanqi-0.1.27.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.27/Yanqi-0.1.27.apk) |
 
 - 更新清单（应用内自动更新的数据源）：<https://github.com/heilvstudio/yanqi-releases/releases/latest/download/latest.json>
 - 应用内路径：「设置 → 关于与更新 → 检查更新」，下载后自动校验 SHA-256，再交给系统安装器。
 - 签名与之前版本一致（Release 签名，`CN=Yanqi`），可直接覆盖安装。
+
+## 0.1.27 变化
+
+- 修复：对话记录的导航滑动条滑块长度一时长一时短；现在滑块长度固定为轨道的固定比例，只随滚动位置移动
+- 功能与 0.1.26 相同
+
+## 0.1.26 变化
+
+- 新增：回复很长、消息很多的对话，右侧有可拖动的导航滑动条，一眼看出当前位置并快速拖动
+- 功能与 0.1.25 相同
 
 ## 0.1.25 变化
 
