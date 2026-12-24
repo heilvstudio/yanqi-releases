@@ -6,11 +6,16 @@
 
 | 版本 | 版本号 | 安装包 |
 |---|---|---|
-| 0.1.24 | 25 | [Yanqi-0.1.24.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.24/Yanqi-0.1.24.apk) |
+| 0.1.25 | 26 | [Yanqi-0.1.25.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.25/Yanqi-0.1.25.apk) |
 
 - 更新清单（应用内自动更新的数据源）：<https://github.com/heilvstudio/yanqi-releases/releases/latest/download/latest.json>
 - 应用内路径：「设置 → 关于与更新 → 检查更新」，下载后自动校验 SHA-256，再交给系统安装器。
 - 签名与之前版本一致（Release 签名，`CN=Yanqi`），可直接覆盖安装。
+
+## 0.1.25 变化
+
+- 修复：对话页弹出键盘时，输入条和键盘之间不再留一大块空白，输入条贴着键盘。
+- 改进：发送/收到消息时，消息列表更可靠地滚动到最新一条。
 
 ## 0.1.24 变化
 
