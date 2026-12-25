@@ -6,11 +6,15 @@
 
 | 版本 | 版本号 | 安装包 |
 |---|---|---|
-| 0.1.45 | 46 | [Yanqi-0.1.45.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.45/Yanqi-0.1.45.apk) |
+| 0.1.46 | 47 | [Yanqi-0.1.46.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.46/Yanqi-0.1.46.apk) |
 
 - 更新清单（应用内自动更新的数据源）：<https://github.com/heilvstudio/yanqi-releases/releases/latest/download/latest.json>
 - 应用内路径：「设置 → 关于与更新 → 检查更新」，下载后自动校验 SHA-256，再交给系统安装器。
 - 签名与之前版本一致（Release 签名，`CN=Yanqi`），可直接覆盖安装。
+
+## 0.1.46 变化
+
+- 机器人页始终可下拉出「已归档」入口（归档为空时显示「暂无归档 · 点按查看」），修复没有归档时下拉无反应
 
 ## 0.1.45 变化
 
