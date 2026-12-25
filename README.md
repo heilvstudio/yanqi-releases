@@ -6,11 +6,18 @@
 
 | 版本 | 版本号 | 安装包 |
 |---|---|---|
-| 0.1.41 | 42 | [Yanqi-0.1.41.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.41/Yanqi-0.1.41.apk) |
+| 0.1.42 | 43 | [Yanqi-0.1.42.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.42/Yanqi-0.1.42.apk) |
 
 - 更新清单（应用内自动更新的数据源）：<https://github.com/heilvstudio/yanqi-releases/releases/latest/download/latest.json>
 - 应用内路径：「设置 → 关于与更新 → 检查更新」，下载后自动校验 SHA-256，再交给系统安装器。
 - 签名与之前版本一致（Release 签名，`CN=Yanqi`），可直接覆盖安装。
+
+## 0.1.42 变化
+
+- 归档改版（Telegram 风格）：长按机器人 →「归档」→ 确认后立刻停用并从主列表隐藏（凭证、人设、聊天记录保留）。
+- 主列表底部不再常驻已归档区；有归档时提示「往下拉一下，可查看已归档的机器人」，在「机器人」页顶部往下拉会出现「已归档」入口，点进「已归档」页查看，可恢复或删除。
+- 已归档页的恢复/删除都要二次确认；恢复后回到主列表（仍是停用状态，需自己打开开关）。
+- 对话页输入框位置下移：键盘收起时底部留白从 120dp 收到 96dp。
 
 ## 0.1.41 变化
 
