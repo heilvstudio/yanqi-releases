@@ -6,11 +6,15 @@
 
 | 版本 | 版本号 | 安装包 |
 |---|---|---|
-| 0.1.48 | 49 | [Yanqi-0.1.48.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.48/Yanqi-0.1.48.apk) |
+| 0.1.49 | 50 | [Yanqi-0.1.49.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.49/Yanqi-0.1.49.apk) |
 
 - 更新清单（应用内自动更新的数据源）：<https://github.com/heilvstudio/yanqi-releases/releases/latest/download/latest.json>
 - 应用内路径：「设置 → 关于与更新 → 检查更新」，下载后自动校验 SHA-256，再交给系统安装器。
 - 签名与之前版本一致（Release 签名，`CN=Yanqi`），可直接覆盖安装。
+
+## 0.1.49 变化
+
+- 修复：退出键盘后输入框挡住最后一条对话（等底部占位动画 260ms 后瞬时贴底；翻旧消息不打断）
 
 ## 0.1.48 变化
 
