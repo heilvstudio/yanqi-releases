@@ -6,12 +6,20 @@
 
 | 版本 | 版本号 | 安装包 |
 |---|---|---|
-| 0.1.43 | 44 | [Yanqi-0.1.43.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.43/Yanqi-0.1.43.apk) |
+| 0.1.45 | 46 | [Yanqi-0.1.45.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.45/Yanqi-0.1.45.apk) |
 
 - 更新清单（应用内自动更新的数据源）：<https://github.com/heilvstudio/yanqi-releases/releases/latest/download/latest.json>
 - 应用内路径：「设置 → 关于与更新 → 检查更新」，下载后自动校验 SHA-256，再交给系统安装器。
 - 签名与之前版本一致（Release 签名，`CN=Yanqi`），可直接覆盖安装。
 
+## 0.1.45 变化
+
+- 归档下拉改 Telegram 式跟手渐显：拉动越深越露出，松手按拉动距离展开（弹簧）或回弹；修慢拉误触长按菜单
+- 0.1.44 为中间版
+
+## 0.1.44 变化
+
+- 机器人页下拉「已归档」入口跟手渐进（下拉距离 0→1 露出），松手按进度展开或弹回
 ## 0.1.43 变化
 
 - 归档入口移到标题下方、第一个机器人上方（仍需下拉才出现）；点进「已归档」页选择恢复或删除。
