@@ -6,11 +6,17 @@
 
 | 版本 | 版本号 | 安装包 |
 |---|---|---|
-| 0.1.46 | 47 | [Yanqi-0.1.46.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.46/Yanqi-0.1.46.apk) |
+| 0.1.47 | 48 | [Yanqi-0.1.47.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.47/Yanqi-0.1.47.apk) |
 
 - 更新清单（应用内自动更新的数据源）：<https://github.com/heilvstudio/yanqi-releases/releases/latest/download/latest.json>
 - 应用内路径：「设置 → 关于与更新 → 检查更新」，下载后自动校验 SHA-256，再交给系统安装器。
 - 签名与之前版本一致（Release 签名，`CN=Yanqi`），可直接覆盖安装。
+
+## 0.1.47 变化
+
+- 归档抽屉状态重做：下拉/上推都跟手，松手 220ms 缓动展开或收起
+- 已展开时上推即可收回（原来只能滚动列表触发且没有动画）
+- 修 0.1.46「滑出来/滑回去不够丝滑、滑回去没反应」
 
 ## 0.1.46 变化
 
