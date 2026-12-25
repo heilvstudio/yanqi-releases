@@ -6,11 +6,17 @@
 
 | 版本 | 版本号 | 安装包 |
 |---|---|---|
-| 0.1.38 | 39 | [Yanqi-0.1.38.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.38/Yanqi-0.1.38.apk) |
+| 0.1.41 | 42 | [Yanqi-0.1.41.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.41/Yanqi-0.1.41.apk) |
 
 - 更新清单（应用内自动更新的数据源）：<https://github.com/heilvstudio/yanqi-releases/releases/latest/download/latest.json>
 - 应用内路径：「设置 → 关于与更新 → 检查更新」，下载后自动校验 SHA-256，再交给系统安装器。
 - 签名与之前版本一致（Release 签名，`CN=Yanqi`），可直接覆盖安装。
+
+## 0.1.41 变化
+
+- 修复底栏偶发点了没反应：切换页动画被手指打断后，底栏高亮与页面可能不同步；现在每次点击都会重新发起切换动画，动画落点会回写底栏状态，失步时再点一下即可恢复
+- 0.1.40：QQ 语音消息改用 `voice_wav_url`（平台已把 SILK 转好的 WAV）再交给语音转写，修掉 QQ 语音转写 400 / 500
+- 0.1.39：语音转文字加「一键填入」（硅基流动 `FunAudioLLM/SenseVoiceSmall`、Groq `whisper-large-v3-turbo`、OpenAI `whisper-1`）；修 AI 服务页键盘顶起时底部被遮住；转写失败会带出服务商返回的具体错误
 
 ## 0.1.38 变化
 
