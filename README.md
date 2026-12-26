@@ -6,11 +6,17 @@
 
 | 版本 | 版本号 | 安装包 |
 |---|---|---|
-| 0.1.49 | 50 | [Yanqi-0.1.49.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.49/Yanqi-0.1.49.apk) |
+| 0.1.53 | 54 | [Yanqi-0.1.53.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.53/Yanqi-0.1.53.apk) |
 
 - 更新清单（应用内自动更新的数据源）：<https://github.com/heilvstudio/yanqi-releases/releases/latest/download/latest.json>
 - 应用内路径：「设置 → 关于与更新 → 检查更新」，下载后自动校验 SHA-256，再交给系统安装器。
 - 签名与之前版本一致（Release 签名，`CN=Yanqi`），可直接覆盖安装。
+
+## 0.1.53 变化
+
+- 新增数字助理入口：「设置 → 数字助理」可设置默认数字助理，长按电源键直接打开言栖「对话」页
+- 小米 / Redmi 需要在「应用信息 → 权限管理 → 其他权限」给言栖开「后台弹出界面」，否则长按电源键后对话页不弹出
+- 数字助理目前只负责把对话页拉到前台，不做语音识别
 
 ## 0.1.49 变化
 
