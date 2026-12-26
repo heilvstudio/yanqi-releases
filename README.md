@@ -6,11 +6,16 @@
 
 | 版本 | 版本号 | 安装包 |
 |---|---|---|
-| 0.1.55 | 56 | [Yanqi-0.1.55.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.55/Yanqi-0.1.55.apk) |
+| 0.1.57 | 58 | [Yanqi-0.1.57.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.57/Yanqi-0.1.57.apk) |
 
 - 更新清单（应用内自动更新的数据源）：<https://github.com/heilvstudio/yanqi-releases/releases/latest/download/latest.json>
 - 应用内路径：「设置 → 关于与更新 → 检查更新」，下载后自动校验 SHA-256，再交给系统安装器。
 - 签名与之前版本一致（Release 签名，`CN=Yanqi`），可直接覆盖安装。
+
+## 0.1.57 变化
+
+- 新增全屏语音助理（长按电源键唤醒 → 全屏对话；可打字/按住说话、读当前屏幕、朗读回答）
+- 修复贴纸标记外露、旧错误残留；0.1.56 为中间开发版，未发布
 
 ## 0.1.55 变化
 
