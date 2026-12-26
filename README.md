@@ -6,11 +6,16 @@
 
 | 版本 | 版本号 | 安装包 |
 |---|---|---|
-| 0.1.58 | 59 | [Yanqi-0.1.58.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.58/Yanqi-0.1.58.apk) |
+| 0.1.59 | 60 | [Yanqi-0.1.59.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.59/Yanqi-0.1.59.apk) |
 
 - 更新清单（应用内自动更新的数据源）：<https://github.com/heilvstudio/yanqi-releases/releases/latest/download/latest.json>
 - 应用内路径：「设置 → 关于与更新 → 检查更新」，下载后自动校验 SHA-256，再交给系统安装器。
 - 签名与之前版本一致（Release 签名，`CN=Yanqi`），可直接覆盖安装。
+
+## 0.1.59 变化
+
+- 撤回数字助理（全屏语音助理）功能：移除设置入口、数字助理页、相关系统服务与权限；恢复到原有界面与权限范围
+- 0.1.50–0.1.58 为数字助理试验版本；0.1.59 起回退，其余功能不变
 
 ## 0.1.58 变化
 
