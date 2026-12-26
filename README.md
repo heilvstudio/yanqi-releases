@@ -6,11 +6,15 @@
 
 | 版本 | 版本号 | 安装包 |
 |---|---|---|
-| 0.1.54 | 55 | [Yanqi-0.1.54.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.54/Yanqi-0.1.54.apk) |
+| 0.1.55 | 56 | [Yanqi-0.1.55.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.55/Yanqi-0.1.55.apk) |
 
 - 更新清单（应用内自动更新的数据源）：<https://github.com/heilvstudio/yanqi-releases/releases/latest/download/latest.json>
 - 应用内路径：「设置 → 关于与更新 → 检查更新」，下载后自动校验 SHA-256，再交给系统安装器。
 - 签名与之前版本一致（Release 签名，`CN=Yanqi`），可直接覆盖安装。
+
+## 0.1.55 变化
+
+- 「重新检查状态」按钮加 Toast 提示（已检查：言栖是默认数字助理 / 还不是默认数字助理），不再像没反应
 
 ## 0.1.54 变化
 
