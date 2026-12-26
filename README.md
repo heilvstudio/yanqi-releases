@@ -6,11 +6,16 @@
 
 | 版本 | 版本号 | 安装包 |
 |---|---|---|
-| 0.1.49 | 50 | [Yanqi-0.1.49.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.49/Yanqi-0.1.49.apk) |
+| 0.1.50 | 61 | [Yanqi-0.1.50.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.50/Yanqi-0.1.50.apk) |
 
 - 更新清单（应用内自动更新的数据源）：<https://github.com/heilvstudio/yanqi-releases/releases/latest/download/latest.json>
 - 应用内路径：「设置 → 关于与更新 → 检查更新」，下载后自动校验 SHA-256，再交给系统安装器。
 - 签名与之前版本一致（Release 签名，`CN=Yanqi`），可直接覆盖安装。
+
+## 0.1.50 变化
+
+- 修复：退出键盘时输入框回位慢——底部预留随键盘高度连续计算（max(键盘高+12dp, 96dp)），不再在动画结束时从 12dp 跳回 96dp
+- 键盘弹出/收起期间逐帧贴底，不再等 260ms 补滚；翻旧消息时不打断
 
 ## 0.1.49 变化
 
