@@ -6,11 +6,15 @@
 
 | 版本 | 版本号 | 安装包 |
 |---|---|---|
-| 0.1.50 | 61 | [Yanqi-0.1.50.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.50/Yanqi-0.1.50.apk) |
+| 0.1.51 | 62 | [Yanqi-0.1.51.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.51/Yanqi-0.1.51.apk) |
 
 - 更新清单（应用内自动更新的数据源）：<https://github.com/heilvstudio/yanqi-releases/releases/latest/download/latest.json>
 - 应用内路径：「设置 → 关于与更新 → 检查更新」，下载后自动校验 SHA-256，再交给系统安装器。
 - 签名与之前版本一致（Release 签名，`CN=Yanqi`），可直接覆盖安装。
+
+## 0.1.51 变化
+
+- 修复：聊天回复里偶尔出现的 `[[sticker:#…]]` 原始标签（不是乱码）——表情标记解析支持 `#`，无效标记也会被剥掉
 
 ## 0.1.50 变化
 
