@@ -6,11 +6,23 @@
 
 | 版本 | 版本号 | 安装包 |
 |---|---|---|
-| 0.1.53 | 64 | [Yanqi-0.1.53.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.53/Yanqi-0.1.53.apk) |
+| 0.1.56 | 67 | [Yanqi-0.1.56.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.56/Yanqi-0.1.56.apk) |
 
 - 更新清单（应用内自动更新的数据源）：<https://github.com/heilvstudio/yanqi-releases/releases/latest/download/latest.json>
 - 应用内路径：「设置 → 关于与更新 → 检查更新」，下载后自动校验 SHA-256，再交给系统安装器。
 - 签名与之前版本一致（Release 签名，`CN=Yanqi`），可直接覆盖安装。
+
+## 0.1.56 变化
+
+- 消息长按菜单改成微信式贴气泡小菜单：贴着被长按的消息弹出深灰小气泡（带小三角指向），只有 复制 / 引用回复 / 删除 三个图标 + 文字；点外面自动收起。
+
+## 0.1.55 变化
+
+- 消息长按菜单（复制 / 引用回复 / 删除）；点击空白处收起键盘；修复长按手势冲突
+
+## 0.1.54 变化
+
+- 点击对话框空白处收起键盘；消息长按菜单（复制 / 引用回复 / 删除）
 
 ## 0.1.53 变化
 
