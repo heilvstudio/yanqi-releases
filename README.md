@@ -6,11 +6,15 @@
 
 | 版本 | 版本号 | 安装包 |
 |---|---|---|
-| 0.1.57 | 68 | [Yanqi-0.1.57.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.57/Yanqi-0.1.57.apk) |
+| 0.1.58 | 69 | [Yanqi-0.1.58.apk](https://github.com/heilvstudio/yanqi-releases/releases/download/v0.1.58/Yanqi-0.1.58.apk) |
 
 - 更新清单（应用内自动更新的数据源）：<https://github.com/heilvstudio/yanqi-releases/releases/latest/download/latest.json>
 - 应用内路径：「设置 → 关于与更新 → 检查更新」，下载后自动校验 SHA-256，再交给系统安装器。
 - 签名与之前版本一致（Release 签名，`CN=Yanqi`），可直接覆盖安装。
+
+## 0.1.58 变化
+
+- 消息长按菜单新增「选择复制」「编辑」：选择复制可拖动选取片段并复制；编辑只改这条本地文字，不重发、不重新生成回复。
 
 ## 0.1.57 变化
 
