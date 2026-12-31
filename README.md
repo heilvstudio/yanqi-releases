@@ -1,4 +1,4 @@
-# 言栖（Yanqi）0.1.65 体验版
+# 言栖（Yanqi）0.1.66 体验版
 
 把对话，留在自己的手机上。
 
@@ -10,13 +10,13 @@
 
 ## 安装
 
-- 体验包：`Yanqi-0.1.65.apk`（从 GitHub Release `heilvstudio/yanqi-releases` 的 `v0.1.65` 下载）
-- 也可从当前工作区根目录的 `Yanqi-0.1.65.apk` 取用
+- 体验包：`Yanqi-0.1.66.apk`（从 GitHub Release `heilvstudio/yanqi-releases` 的 `v0.1.66` 下载）
+- 也可从当前工作区根目录的 `Yanqi-0.1.66.apk` 取用
 - 手机允许「安装未知应用」后点击安装即可
-- 包名：`app.yanqi.bot`，当前版本 `0.1.65 (76)`
+- 包名：`app.yanqi.bot`，当前版本 `0.1.66 (77)`
 - 签名：Release 签名（`CN=Yanqi`），后续更新使用同一个签名
-- SHA-256：`D6FA918569AFB4534F190748ED0AD1556E8CA197228CF15181CE12E1B21CF7D0`
-- 如果系统没有弹出安装提示：打开手机的「文件管理 → 下载」，点击 `Yanqi-0.1.65.apk`，并按提示允许「安装未知应用」
+- SHA-256：`5AC3D2DB9C4CA1A5E334F5FDBD3EEA93C5622E7E79FE471CD74277F68EB6768F`
+- 如果系统没有弹出安装提示：打开手机的「文件管理 → 下载」，点击 `Yanqi-0.1.66.apk`，并按提示允许「安装未知应用」
 
 ## 第一次打开
 
@@ -55,6 +55,10 @@
 - 应用内更新已接入：`UPDATE_MANIFEST_URL` 指向 `https://github.com/heilvstudio/yanqi-releases/releases/latest/download/latest.json`；「设置 → 关于与更新 → 检查更新」可下载、校验 SHA-256 并交给系统安装器
 - 自定义应用名「言栖」与图标（见 `docs/icon-preview.png`）
 
+## 0.1.66 变化
+
+- 新增「主动能力 → 定时提醒」：设置里设一条提醒（内容 + 几分钟后 / 每天重复），到点由言栖发系统通知主动提醒（本地触发，不经服务器，需 App 后台运行）。
+- 实机验证：设「drink water，1 分钟后」→ 23:31 通知（⏰ 言栖提醒）弹出，运行诊断出现 `[reminder] fired id=…`；一次性提醒触发后自动从列表消失。
 ## 0.1.65 变化
 
 - 修复：自动压缩把旧消息裁成 16 条时，可能从「助手」消息开头，导致之后发消息被 AI 服务拒绝（an assistant message must follow a user message / chat error y3）；现在压缩后若首条不是用户消息，就丢掉直到第一条用户消息为止。
