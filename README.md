@@ -55,6 +55,10 @@
 - 应用内更新已接入：`UPDATE_MANIFEST_URL` 指向 `https://github.com/heilvstudio/yanqi-releases/releases/latest/download/latest.json`；「设置 → 关于与更新 → 检查更新」可下载、校验 SHA-256 并交给系统安装器
 - 自定义应用名「言栖」与图标（见 `docs/icon-preview.png`）
 
+## 0.1.69 变化
+
+- 全界面列表上下边缘渐隐（对话/机器人/设置）：滚到边缘时内容渐渐淡出
+
 ## 0.1.68 变化
 
 - 备份与迁移：设置 → 备份与迁移。导出口令加密的备份文件（AES-256-GCM；PBKDF2-HMAC-SHA256 120000 次派生；口令至少 6 位）到自选位置；换手机后在「从备份恢复」选择 .yanqi.json 并输入当时口令即可整份覆盖恢复（设置、机器人凭据、AI 配置、对话、长期记忆、定时提醒）。表情图片与自定义背景不在备份内。
