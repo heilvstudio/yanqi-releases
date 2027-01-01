@@ -1,8 +1,10 @@
-# 言栖（Yanqi）0.1.90 体验版
+# 言栖（Yanqi）0.1.91 体验版
 
 把对话，留在自己的手机上。
 
 言栖是一个**原生 Android 的多渠道官方机器人后台**：机器人连接、AI 对话、识图、联网搜索和表情库都在这台手机上运行，不需要电脑、不需要开发者服务器。
+
+开发者：**南晨**　·　组织：**黑律Studio（微信公众号）**
 
 > 后续迭代前的当前状态、未决设计和关键约束见 [`docs/PROJECT_STATE.md`](docs/PROJECT_STATE.md)。
 >
@@ -10,13 +12,13 @@
 
 ## 安装
 
-- 体验包：`Yanqi-0.1.90.apk`（从 GitHub Release `heilvstudio/yanqi-releases` 的 `v0.1.90` 下载）
-- 也可从当前工作区根目录的 `Yanqi-0.1.90.apk` 取用
+- 体验包：`Yanqi-0.1.91.apk`（从 GitHub Release `heilvstudio/yanqi-releases` 的 `v0.1.91` 下载）
+- 也可从当前工作区根目录的 `Yanqi-0.1.91.apk` 取用
 - 手机允许「安装未知应用」后点击安装即可
-- 包名：`app.yanqi.bot`，当前版本 `0.1.90 (101)`
+- 包名：`app.yanqi.bot`，当前版本 `0.1.91 (102)`
 - 签名：Release 签名（`CN=Yanqi`），后续更新使用同一个签名
-- SHA-256：`8E69A05C8CC1D4D64F1066ADF14EF12688C3FE09847FB1FAE3CE5E15A54C208D`
-- 如果系统没有弹出安装提示：打开手机的「文件管理 → 下载」，点击 `Yanqi-0.1.90.apk`，并按提示允许「安装未知应用」
+- SHA-256：`0BC9508EB40E497B58BDCEE8551B2FC69A3EF5A480EC866EB943CF8F3AEC10BB`
+- 如果系统没有弹出安装提示：打开手机的「文件管理 → 下载」，点击 `Yanqi-0.1.91.apk`，并按提示允许「安装未知应用」
 
 ## 第一次打开
 
@@ -54,6 +56,12 @@
 - 隐私说明、使用须知、第三方服务清单、使用说明内置
 - 应用内更新已接入：`UPDATE_MANIFEST_URL` 指向 `https://github.com/heilvstudio/yanqi-releases/releases/latest/download/latest.json`；「设置 → 关于与更新 → 检查更新」可下载、校验 SHA-256 并交给系统安装器
 - 自定义应用名「言栖」与图标（见 `docs/icon-preview.png`）
+
+## 0.1.91 变化
+
+- 「关于与更新」页新增开发者署名：开发者：南晨；组织：黑律Studio（微信公众号）
+- 反馈邮件签名带上「开发者：南晨」「组织：黑律Studio（微信公众号）」，收信人一眼知道是谁在回信
+- 隐私说明、使用须知、开源与许可补充开发者与组织身份；隐私说明的更新日期改为 2027 年 1 月 1 日
 
 ## 0.1.90 变化
 
