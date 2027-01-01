@@ -1,4 +1,4 @@
-# 言栖（Yanqi）0.1.74 体验版
+# 言栖（Yanqi）0.1.75 体验版
 
 把对话，留在自己的手机上。
 
@@ -10,13 +10,13 @@
 
 ## 安装
 
-- 体验包：`Yanqi-0.1.74.apk`（从 GitHub Release `heilvstudio/yanqi-releases` 的 `v0.1.74` 下载）
-- 也可从当前工作区根目录的 `Yanqi-0.1.74.apk` 取用
+- 体验包：`Yanqi-0.1.75.apk`（从 GitHub Release `heilvstudio/yanqi-releases` 的 `v0.1.75` 下载）
+- 也可从当前工作区根目录的 `Yanqi-0.1.75.apk` 取用
 - 手机允许「安装未知应用」后点击安装即可
-- 包名：`app.yanqi.bot`，当前版本 `0.1.74 (85)`
+- 包名：`app.yanqi.bot`，当前版本 `0.1.75 (86)`
 - 签名：Release 签名（`CN=Yanqi`），后续更新使用同一个签名
-- SHA-256：`8D31D03A7C9240E55158989418A9501691533674174AA57F21EF73618E0484FE`
-- 如果系统没有弹出安装提示：打开手机的「文件管理 → 下载」，点击 `Yanqi-0.1.74.apk`，并按提示允许「安装未知应用」
+- SHA-256：`20F4B7D60AA51D1DCA59B628FA46063ED626D1FA599A283AC31F232448CFD564`
+- 如果系统没有弹出安装提示：打开手机的「文件管理 → 下载」，点击 `Yanqi-0.1.75.apk`，并按提示允许「安装未知应用」
 
 ## 第一次打开
 
@@ -55,6 +55,13 @@
 - 应用内更新已接入：`UPDATE_MANIFEST_URL` 指向 `https://github.com/heilvstudio/yanqi-releases/releases/latest/download/latest.json`；「设置 → 关于与更新 → 检查更新」可下载、校验 SHA-256 并交给系统安装器
 - 自定义应用名「言栖」与图标（见 `docs/icon-preview.png`）
 
+## 0.1.75 变化
+
+- 主动能力升级：不用再进设置页手动填 —— 在对话里直接说（比如「16:28 提醒我喝水」「每天早上 8 点订阅 AI 新闻」），AI 解析后自动创建提醒/订阅。
+- 实现：AI 输出控制标记 [[remind:yyyy-MM-dd HH:mm|内容]] / [[subscribe:yyyy-MM-dd HH:mm|daily|主题]]，BotRuntime 的 applyProactiveTokens 解析后写入 Reminder / Subscription（只接受未来时间，一次最多一条），并回复「⏰ 已定好提醒：…」/「📰 已订阅：…」。
+- 提示词：每次聊天的【主动能力】附加块只给直接对机器人说的话（含本地「默认助手」对话）；群里等不直接对话的不注入。
+- 真机验证：默认助手对话里说「Please remind me at 16:28 to drink water」→ 回复「⏰ 已定好提醒：2027-01-01 16:28 · 喝水」→ 16:28 系统通知「⏰ 言栖提醒 / 喝水」。
+- 0.1.74 的订阅功能不变。
 ## 0.1.74 变化
 
 - 主动能力 v2：新增「订阅 · 定期推送」——在「设置 → 主动能力」填订阅主题、首次分钟数、是否每天重复，到点后 AI 围绕主题生成一份最新简讯（默认联网搜索），以系统通知推送；生成失败会记诊断日志并在下次 tick 重试。
