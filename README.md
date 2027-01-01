@@ -1,4 +1,4 @@
-﻿# 言栖（Yanqi）0.1.83 体验版
+# 言栖（Yanqi）0.1.84 体验版
 
 把对话，留在自己的手机上。
 
@@ -10,13 +10,13 @@
 
 ## 安装
 
-- 体验包：`Yanqi-0.1.83.apk`（从 GitHub Release `heilvstudio/yanqi-releases` 的 `v0.1.83` 下载）
-- 也可从当前工作区根目录的 `Yanqi-0.1.83.apk` 取用
+- 体验包：`Yanqi-0.1.84.apk`（从 GitHub Release `heilvstudio/yanqi-releases` 的 `v0.1.84` 下载）
+- 也可从当前工作区根目录的 `Yanqi-0.1.84.apk` 取用
 - 手机允许「安装未知应用」后点击安装即可
-- 包名：`app.yanqi.bot`，当前版本 `0.1.83 (94)`
+- 包名：`app.yanqi.bot`，当前版本 `0.1.84 (95)`
 - 签名：Release 签名（`CN=Yanqi`），后续更新使用同一个签名
 - SHA-256：`C1C27EC894C3D0AA9E8E6B0EAC86DA657A8E6402729E614D1B6A4939F9DF7C91`
-- 如果系统没有弹出安装提示：打开手机的「文件管理 → 下载」，点击 `Yanqi-0.1.83.apk`，并按提示允许「安装未知应用」
+- 如果系统没有弹出安装提示：打开手机的「文件管理 → 下载」，点击 `Yanqi-0.1.84.apk`，并按提示允许「安装未知应用」
 
 ## 第一次打开
 
@@ -55,7 +55,7 @@
 - 应用内更新已接入：`UPDATE_MANIFEST_URL` 指向 `https://github.com/heilvstudio/yanqi-releases/releases/latest/download/latest.json`；「设置 → 关于与更新 → 检查更新」可下载、校验 SHA-256 并交给系统安装器
 - 自定义应用名「言栖」与图标（见 `docs/icon-preview.png`）
 
-## 0.1.83 变化
+## 0.1.84 变化
 
 - 去掉重复的品牌露出：首页顶部不再重复「言栖 / 把对话留在自己的手机上」（保留侧栏按钮与本地运行状态）；设置页顶部品牌卡移除；对话空状态不再放大 logo；没有机器人的插画从 logo 换成「＋」图标；抽屉底部改为「数据只留在本机」；外观预览标题改为「预览」。关于/引导页的 icon 与名称保留。
 ## 0.1.82 变化
