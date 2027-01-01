@@ -1,4 +1,4 @@
-# 言栖（Yanqi）0.1.86 体验版
+# 言栖（Yanqi）0.1.87 体验版
 
 把对话，留在自己的手机上。
 
@@ -10,13 +10,13 @@
 
 ## 安装
 
-- 体验包：`Yanqi-0.1.86.apk`（从 GitHub Release `heilvstudio/yanqi-releases` 的 `v0.1.86` 下载）
-- 也可从当前工作区根目录的 `Yanqi-0.1.86.apk` 取用
+- 体验包：`Yanqi-0.1.87.apk`（从 GitHub Release `heilvstudio/yanqi-releases` 的 `v0.1.87` 下载）
+- 也可从当前工作区根目录的 `Yanqi-0.1.87.apk` 取用
 - 手机允许「安装未知应用」后点击安装即可
-- 包名：`app.yanqi.bot`，当前版本 `0.1.86 (97)`
+- 包名：`app.yanqi.bot`，当前版本 `0.1.87 (98)`
 - 签名：Release 签名（`CN=Yanqi`），后续更新使用同一个签名
-- SHA-256：`DC7E544A9E304587BF00784CF5C36931D383E138F759A93E1768E59EE86353FA`
-- 如果系统没有弹出安装提示：打开手机的「文件管理 → 下载」，点击 `Yanqi-0.1.86.apk`，并按提示允许「安装未知应用」
+- SHA-256：`066E77624D337068C31E6299606D70EA4EEF742A2F79042CE6EB18CEADC91B06`
+- 如果系统没有弹出安装提示：打开手机的「文件管理 → 下载」，点击 `Yanqi-0.1.87.apk`，并按提示允许「安装未知应用」
 
 ## 第一次打开
 
@@ -54,6 +54,10 @@
 - 隐私说明、使用须知、第三方服务清单、使用说明内置
 - 应用内更新已接入：`UPDATE_MANIFEST_URL` 指向 `https://github.com/heilvstudio/yanqi-releases/releases/latest/download/latest.json`；「设置 → 关于与更新 → 检查更新」可下载、校验 SHA-256 并交给系统安装器
 - 自定义应用名「言栖」与图标（见 `docs/icon-preview.png`）
+
+## 0.1.87 变化
+- AI 服务菜单去掉重复的「用量与余额」，菜单剩 4 项；用量与余额统一由设置页顶部卡片点「详情」进入，返回回到设置页
+- 设置页用量卡增加按服务商的用量摘要；余额提示改为点「详情」查询
 
 ## 0.1.86 变化
 
