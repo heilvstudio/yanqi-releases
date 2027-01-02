@@ -1,4 +1,4 @@
-# 言栖（Yanqi）0.1.98 体验版
+# 言栖（Yanqi）0.1.99 体验版
 
 把对话，留在自己的手机上。
 
@@ -12,13 +12,13 @@
 
 ## 安装
 
-- 体验包：`Yanqi-0.1.98.apk`（从 GitHub Release `heilvstudio/yanqi-releases` 的 `v0.1.98` 下载）
-- 也可从当前工作区根目录的 `Yanqi-0.1.98.apk` 取用
+- 体验包：`Yanqi-0.1.99.apk`（从 GitHub Release `heilvstudio/yanqi-releases` 的 `v0.1.99` 下载）
+- 也可从当前工作区根目录的 `Yanqi-0.1.99.apk` 取用
 - 手机允许「安装未知应用」后点击安装即可
-- 包名：`app.yanqi.bot`，当前版本 `0.1.98 (109)`
+- 包名：`app.yanqi.bot`，当前版本 `0.1.99 (110)`
 - 签名：Release 签名（`CN=Yanqi`），后续更新使用同一个签名
-- SHA-256：`2E807FB6BFFD71337BE042195E85B4A774E490CDA5F39E040B5501A0D262099D`
-- 如果系统没有弹出安装提示：打开手机的「文件管理 → 下载」，点击 `Yanqi-0.1.98.apk`，并按提示允许「安装未知应用」
+- SHA-256：`D9D5CD8BD49B60BF34DFDE5F9E2F29176597424F1E57EDD7874DD43EE29FB916`
+- 如果系统没有弹出安装提示：打开手机的「文件管理 → 下载」，点击 `Yanqi-0.1.99.apk`，并按提示允许「安装未知应用」
 
 ## 第一次打开
 
@@ -56,6 +56,13 @@
 - 隐私说明、使用须知、第三方服务清单、使用说明内置
 - 应用内更新已接入：`UPDATE_MANIFEST_URL` 指向 `https://github.com/heilvstudio/yanqi-releases/releases/latest/download/latest.json`；「设置 → 关于与更新 → 检查更新」可下载、校验 SHA-256 并交给系统安装器
 - 自定义应用名「言栖」与图标（见 `docs/icon-preview.png`）
+
+## 0.1.99 变化
+
+- **全新应用图标 G1「磷光黑」**：只保留两个形状——荧光黄绿（`#CCFF33`）的终端提示符 `>` 和块状光标；径向渐变黑底（`#17191C → #060607`），带一圈很淡的荧光外晕。图案本身不含文字与渐变以外的装饰，小尺寸（28px）仍能一眼认出。
+- **自适应图标重做**：`ic_launcher_foreground`（`>` + 块状光标 + 柔光，落在中央约 60×40dp 安全区内）、新增 `ic_launcher_background`（径向渐变黑底）、`ic_launcher_monochrome`（主题图标与通知小图标同步换成 `>▮`）；方形与圆形启动器图标共用这套图层。
+- **BrandMark 跟着换**：抽屉顶部、关于与更新、引导页的品牌头从墨绿奶白泡泡改为黑底渐变 + 荧光黄绿 `>▮`，与桌面图标同一张脸。
+- `docs/icon-preview.png` 与 `docs/icon-preview.svg` 更新为新图标。
 
 ## 0.1.98 变化
 
